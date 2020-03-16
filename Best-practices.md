@@ -1,5 +1,3 @@
-## Best Practices
-
 **Managing user expectations**:
 
  - Only Team owners will be able to create a new activity
