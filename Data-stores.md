@@ -1,17 +1,16 @@
 
-## Data stores
 The app uses the following data store:
 
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 
-**Azure Storage Account**
+**Azure table storage account**
 				
 
- - [Table] to store group activity data and team users mapped to each group.
+ - [Table] to store group activity data and users in the team mapped to each group.
 
-**Storage account**
+## Storage account
 
-**GroupActivityMetadata Table:**
+### GroupActivityMetadata Table
 |Attribute| Comment |
 |--|--|
 | PartitionKey | Team Id |
@@ -29,7 +28,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 | IsNotificationActive| True if Notification is active on channel|
 | ServiceUrl| Bot activity service url|
 			 
- **ChannelNotification Table:**
+### ChannelNotification Table
  
 |Attribute| Comment  |
 |--|--|
