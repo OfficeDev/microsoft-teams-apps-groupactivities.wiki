@@ -1,5 +1,3 @@
-# Cost Estimates
-
 ## Assumptions
 
 The estimate below assumes:
