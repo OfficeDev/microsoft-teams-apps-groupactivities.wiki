@@ -1,4 +1,4 @@
-**Managing user expectations**:
+**Known Limitations and Managing user expectations**:
 
  - Only Team owners will be able to create a new activity
  - Each team can have a maximum of 30 private channels and each private channel can have a maximum of 250 members. The 30 private channel limit is in addition to the 200 standard channel limit per team.
