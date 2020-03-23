@@ -4,7 +4,7 @@ For organizations including education institutions, there is often a need to cre
  
 Without Group Activity app, it would involve first doing the pairing manually, then going and creating the channels (or letting team members figure their own collaboration environment) and finally adding users to such private channels.
 
-Using the Group Activities app in Microsoft Teams, activity authors will have the ability to create assignments or activities and distribute the team members in a team/class in randomized groups depending on the grouping criteria and create Standard or Private channels for each of those groups that enables members to have their own workspace for collaboration. 
+Using the Group Activities app in Microsoft Teams, activity authors will have the ability to create assignments or activities and distribute the team members in a team/class in randomized groups depending on the grouping criteria and create Standard or Private channels for each of those groups that enables members to have their own workspace for collaboration. The activity author will be added to all standard channels created by the app.
 
 The grouping criteria consists of two options
  - Create groups by dividing into equal number of team members in each group
@@ -12,7 +12,6 @@ The grouping criteria consists of two options
 
 While creating a group activity, activity authors will also have the option to select if they would like the bot to send reminders until each activity is scheduled to be completed. The bot will send 2 reminders daily at 10 AM and 4 PM until the due date of the activity.
 
-Only Team owners can create an activity and the activity author will be added to all channels created by the bot.
 
 [<<ToDo>>Placeholder for Mockups]
 
