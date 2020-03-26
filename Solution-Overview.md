@@ -27,7 +27,7 @@ The app majorly performs below actions -
 
 Azure table storage to store group activity data and user to group mapping. Details are provided in data stores [section](https://github.com/OfficeDev/microsoft-teams-apps-groupactivities/wiki/Data-stores).
 
-### Microsoft graph APIs
+### Microsoft Graph APIs
 Application creates private and public channels which requires delegated permission and requires tenant admin to provide consent.
 
 |Sr. No.| Use Case | API|  Delegated permissions| API version
