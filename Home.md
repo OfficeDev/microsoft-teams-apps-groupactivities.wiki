@@ -12,8 +12,9 @@ The grouping criteria consists of two options
 
 While creating a group activity, activity authors will also have the option to select if they would like the app to send reminders until each activity is scheduled to be completed. The app will send 2 reminders daily at 10 AM and 5 PM until the due date of the activity.
 
-
-[<<ToDo>>Placeholder for Mockups]
+[[/Images/GroupActivities_01.png|Group activity creating using messaging extension]]
+[[/Images/GroupActivities_02.png|Group activity create form]]
+[[/Images/GroupActivities_03.png|Activity summary message]]
 
 - [Solution overview](Solution-Overview)
 
