@@ -15,17 +15,18 @@ The app majorly performs below actions -
 - Provides user sign in flow using Bot service AAD v2 connection settings to get all users in team
 
 - Gets logged in users role in team
+
 - Gets list of existing channels in team and creates new channels using [Create channel](https://docs.microsoft.com/ko-kr/graph/api/channel-post?view=graph-rest-beta&tabs=http) Graph API. Uses delegated permission to create standard and public channels. Application will use AAD app registration and graph scope which requires tenant admin approval to perform channel creation operation.
 
-- Group activity notifications are send to users till the date entered by user while creating the group activity.A background job is scheduled that sends the notification at 10 am (UTC Timezone) and 5 pm (UTC Timezone).
+- Group activity notifications are send to users till assignment due date. Application is using [IHostedService](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/hosted-services?view=aspnetcore-2.1&tabs=visual-studio) to run the background job to send the notification at 10 AM (UTC Timezone) and 5 PM (UTC Timezone). Notification will be sent to `public` channels. 
 
 - Application fetch data from azure table storage to show recent group creation activities in Messaging Extension. More details on table schema can be found [here](https://github.com/OfficeDev/microsoft-teams-apps-groupactivities/wiki/Data-stores).
 
-- Task module is invoked for creating groups and channels by clicking on the ‘+’ icon of the associated messaging extension and through a message action by clicking the ellipses on any active conversation in the General channel. Task module renders an adaptive card.
+- Task module invoked for creating groups and channels by clicking on the ‘+’ icon of the associated messaging extension uses adaptive card input form. 
 
-### Azure table storage
+### Azure Table storage
 
-Azure table storage to store group activity data and user to group mapping. Details are provided in data stores [section](https://github.com/OfficeDev/microsoft-teams-apps-groupactivities/wiki/Data-stores).
+Azure Table storage to store group activity data and user to group mapping. Details are provided in data stores [section](https://github.com/OfficeDev/microsoft-teams-apps-groupactivities/wiki/Data-stores).
 
 ### Microsoft Graph APIs
 Application creates private and public channels which requires delegated permission and requires tenant admin to provide consent.
