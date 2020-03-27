@@ -1,5 +1,5 @@
 
-[[Images/SolutionOverview.PNG|Solution overview]]
+[[Images/Solution_Overview.png|Solution overview]]
 
 ## Bot Components
 
