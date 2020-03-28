@@ -48,8 +48,13 @@ We recommend that you copy these values into a text file, using an application l
 7.  In the navigation pane, click API permissions to open the API permissions panel. It is a best practice to explicitly set the API permissions for the app.
 
 	-   Click Add a permission to show the Request API permissions pane.
-	-   Select Microsoft APIs and Microsoft Graph : Choose Delegated permissions and make sure the permissions you need are selected. Group Activities Bot requires Group.ReadWrite.All  Group.Read.All  User.Read.
-	-   Click Add permissions.
+	-   Select Microsoft Graph : Choose Delegated permissions and select below permission
+        * Group.ReadWrite.All
+        * Group.Read.All
+        * User.Read
+	-   Click Add permissions button.
+
+8. Once added, please click on `Grant admin consent for [your organization name]`. Please note that it requires tenant admin consent (tenant admin can also provide consent for entire organization while the bot in Microsoft Teams is set up). 
 
 ### Step 2: Deploy to your Azure subscription
 
@@ -118,7 +123,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
     
     e. For Tenant ID, enter the directory (tenant) ID that your recorded earlier for your Azure Active Directory v2 app. This will be the tenant associated with the users who can be authenticated.
     
-    f. For Scopes, enter the names of the permissions you choose from application registration. Enter space separated values: Group.ReadWrite.All  Group.Read.All  User.Read.
+    f. For Scopes, enter the names of the permissions you choose from application registration. Enter space separated values: Group.ReadWrite.All  Group.Read.All  User.Read
     
 5.  Click Save.
 
@@ -136,7 +141,7 @@ Create Teams app package: to install in teams chat.
 
 4.  Change the <> placeholder to your Azure Active Directory v2 application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
     
-5.  In the "validDomains" section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "GroupActivities" as the base name, change the placeholder to  [GroupActivities.azurewebsites.net](http://expertfinder.azurewebsites.net/)  . Also add "[token.botframework.com](http://token.botframework.com/)  " in the valid domains for allowing the Azure Active Directory v2 sign-in prompt to open.
+5.  In the `validDomains` section, replace the <> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "GroupActivities" as the base name, change the placeholder to  `GroupActivities.azurewebsites.net. in the valid domains for allowing the Azure Active Directory v2 sign-in prompt to open.
 
 	
 [[/Images/Manifest.PNG|App manifest]]
