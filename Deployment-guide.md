@@ -24,16 +24,16 @@ Register one Azure AD applications in your tenant's directory
 	    -   Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)
 
 	
-[[/Images/MultitenantCreation.png|Register Azure AD application]]
+[[/Images/MultitenantCreation.PNG|Register Azure AD application]]
 
 3. Click on the "Register" button.
 4. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 	
-[[/Images/MultitenantAppOverview.png|Register Azure AD application]]
+[[/Images/MultitenantAppOverview.PNG|Register Azure AD application]]
 
 5. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description (Name of the secret) for the secret and select an expiry time (As per the requirement). Click "Add".
 	
-[[/Images/MultitenantAppSecret.png|Register Azure AD application]]
+[[/Images/MultitenantAppSecret.PNG|Register Azure AD application]]
 
 6. Once the client secret is created, copy its  **Value**; we will need it later. At this point you have 3 values:
 
@@ -146,7 +146,7 @@ Create Teams app package: to install in teams chat.
 5.  In the `validDomains` section, replace the <validdomains> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "GroupActivities" as the base name, change the placeholder to  `GroupActivities.azurewebsites.net. in the valid domains for allowing the Azure Active Directory v2 sign-in prompt to open.
 
 	
-[[/Images/Manifest.png|Create the Teams app packages]]
+[[/Images/Manifest.PNG|Create the Teams app packages]]
 
 6.  Create a ZIP package with the manifest.json, color.png, and outline.png. The two image files are the icons for your app in Teams.
 
